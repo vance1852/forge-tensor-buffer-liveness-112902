@@ -1,0 +1,15 @@
+{
+  "name": "tensor-arena-liveness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "图语言活跃性分析、小设备张量缓冲区内存计划与本地执行验证",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli/demo.mjs",
+    "inspect": "node src/cli/inspect.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
