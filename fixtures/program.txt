@@ -1,0 +1,6 @@
+buffer tmp bytes 32 align 8
+view body = tmp[0:16]
+view tail = tmp[16:32]
+fork when usePreview { async consume body until read_done } else { emit tail as persistent }
+op finish uses tmp in_place
+schedule maxActive 2

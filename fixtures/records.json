@@ -1,0 +1,72 @@
+{
+  "devices": {
+    "small": {
+      "bytes": 40,
+      "align": 8,
+      "maxActive": 2
+    },
+    "large": {
+      "bytes": 80,
+      "align": 8,
+      "maxActive": 2
+    }
+  },
+  "plans": [
+    {
+      "run": "R1",
+      "branch": "preview",
+      "regions": [
+        [
+          0,
+          16
+        ],
+        [
+          16,
+          32
+        ]
+      ]
+    },
+    {
+      "run": "R2",
+      "branch": "persistent",
+      "regions": [
+        [
+          0,
+          24
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "run": "R1",
+      "event": "emit",
+      "at": 1
+    },
+    {
+      "run": "R1",
+      "event": "cancel_notice",
+      "at": 2
+    },
+    {
+      "run": "R2",
+      "event": "request",
+      "at": 3
+    },
+    {
+      "run": "R1",
+      "event": "read_done",
+      "at": 5
+    },
+    {
+      "run": "R2",
+      "event": "release",
+      "at": 9
+    }
+  ],
+  "control": {
+    "run": "R3",
+    "independent": true,
+    "bytes": 8
+  }
+}
