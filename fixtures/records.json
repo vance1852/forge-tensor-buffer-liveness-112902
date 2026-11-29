@@ -34,7 +34,8 @@
           0,
           24
         ]
-      ]
+      ],
+      "requestedBytes": 24
     }
   ],
   "events": [
@@ -67,6 +68,23 @@
   "control": {
     "run": "R3",
     "independent": true,
-    "bytes": 8
-  }
+    "bytes": 8,
+    "separateDevice": "monitor"
+  },
+  "actualSlots": [
+    {
+      "run": "R1",
+      "view": "body",
+      "base": 0,
+      "bytes": 16,
+      "heldUntil": 5
+    },
+    {
+      "run": "R2",
+      "view": "result",
+      "base": 0,
+      "bytes": 24,
+      "admittedAt": 3
+    }
+  ]
 }
